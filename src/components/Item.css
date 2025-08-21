@@ -1,0 +1,23 @@
+/* Existing styles */
+.inc-dec{
+    display: flex;
+    align-items: center;
+}
+.inc{
+    width: fit-content !important;
+    margin: auto 0;
+}
+.not-Found{
+    margin-left: 560px;
+}
+.quantity{
+    margin: 10px;
+}
+
+/* New CSS to increase image size */
+.products {
+  width: 100px; /* Increased width */
+  height: 100px; /* Increased height */
+  object-fit: contain; /* Ensures the image fits within the new dimensions */
+  border-radius: 5px;
+}

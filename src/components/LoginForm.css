@@ -1,0 +1,108 @@
+.bg-img {
+    background-image: url('../assets/Background.png');
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form {
+    width: 70%;
+}
+
+.input {
+    background-color: white;
+    color: black;
+    padding-inline-start: 30px;
+    font-size: 15px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid black;
+    width: 100%;
+    flex: 1;
+    padding-inline-start: 40px;
+
+}
+
+.input-box {
+    width: 100%
+}
+
+.input-cont {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+
+}
+
+.input-cont img {
+    position: absolute;
+    left: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+
+}
+
+.login-bg {
+    background-color: white;
+    height: 50%;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem;
+    border-radius: 10px;
+}
+
+.label {
+    color: black;
+}
+
+.image {
+    margin-bottom: 2rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.check-total {
+    display: flex;
+    padding-top: 10px;
+}
+
+.check {
+    background-color: green;
+    margin-right: 10px;
+}
+
+.button {
+    color: white;
+    background-color: green;
+    width: 100%;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .bg-img {
+        background-image: url('../assets/BackgroundMobile.png');
+        background-size: cover;
+        width: 100vw;
+        height: 100vh;
+    }
+
+    .login-bg {
+        width: 90%;
+        height: auto;
+        margin: 10px;
+    
+    }
+
+    .form {
+        width: 100%;
+        padding: 40px;
+    }
+}

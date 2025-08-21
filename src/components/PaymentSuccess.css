@@ -1,0 +1,54 @@
+.payment-successful-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;/* Height between nav and footer */
+  padding: 20px;
+  margin-bottom: 100px;
+  margin-left: 550px
+}
+
+.payment-successful-card {
+  padding: 40px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  width: 100%;
+}
+
+.success-icon {
+  color: #28a745;
+  margin-bottom: 20px;
+}
+
+.payment-successful-heading {
+  font-size: 2em;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.payment-successful-text {
+  font-size: 1em;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.return-button {
+  margin-top: 30px;
+  padding: 12px 24px;
+  font-size: 1em;
+  font-weight: bold;
+  color: white;
+  background-color: #28a745;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.return-button:hover {
+  background-color: #218838;
+}

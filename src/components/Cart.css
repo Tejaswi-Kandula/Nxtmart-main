@@ -1,0 +1,137 @@
+/* Styling for the main cart page layout */
+.cart-main-container {
+    display: flex;
+    flex-direction: column;
+    height: 500px;
+    overflow-y: scroll;
+    margin-bottom: 150px;
+    
+}
+
+.cart-container {
+    .cart-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    gap: 20px;
+
+}
+
+}
+
+.item-heading {
+   
+    font-size: 2em;
+    font-weight: 600;
+    color: #333;
+    text-align: left;
+    margin-left: 40px;
+}
+
+.cart-items-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: white;
+   
+}
+/* Bill Section Styling */
+.bill-section {
+    width: 1410px;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    height: fit-content;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    align-self: flex-end; /* Align to the right */
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.bill-details {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 10px;
+}
+
+.checkout-button {
+    background-color: #28a745;
+    color: white;
+    width: 130px;
+    margin-left: 1300px;
+}
+
+.checkout-button:hover {
+    background-color: #218838;
+}
+
+/* Empty Cart View Styling */
+.empty-cart-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-bottom: 100px;
+    margin-left: 700px;
+}
+
+.empty-cart-image {
+    width: 50px;
+    height: 40px;
+}
+
+.empty-cart-text {
+    font-size: 18px;
+    color: #555;
+    margin-top: 10px;
+}
+
+/* Specific styling for product cards within the cart page */
+.cart-items-list .product-card {
+    width: 1430px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.cart-items-list .product-card img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+.cart-items-list .product-card .item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.cart-items-list .product-card .text {
+    font-weight: bold;
+    font-size: 18px;
+}
+.cart-content-wrapper {
+  position: absolute;
+  top: 70px;
+  bottom: 180px; /* Adjust this to match the height of your footer */
+  left: 0;
+  right: 0;
+  overflow-y: auto;
+  padding-top: 20px;
+}
+
+.cart-items-list .product-card .paras {
+    color: #808080;
+    font-size: 14px;
+}

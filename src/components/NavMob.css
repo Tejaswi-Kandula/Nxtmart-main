@@ -1,0 +1,41 @@
+.mobile-categories-bar {
+    display: flex;
+    overflow-x: scroll;
+    padding: 10px;
+    gap: 15px;
+    background-color: white;
+    border-bottom: 1px solid #e0e0e0;
+    position: fixed;
+    top: 70px;
+    width: 100%;
+    z-index: 999;
+}
+
+.mobile-category-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-width: 80px;
+}
+
+.mobile-category-icon-wrapper {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f7f3;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.mobile-category-icon-wrapper img {
+    width: 30px;
+    height: 30px;
+}
+
+.mobile-category-text {
+    font-size: 12px;
+    margin-top: 5px;
+}

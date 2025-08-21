@@ -1,0 +1,308 @@
+.image2 {
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    padding: 10px;
+}
+
+.navbar {
+    background-color: #D8D8D8;
+    width: 100vw;
+    position: fixed;
+    top: 0;
+    display: flex;
+    height: 70px;
+}
+
+.nav {
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.color {
+    color: #2cb135;
+    font-weight: bold;
+    border-bottom: 2px solid #2cb135;
+}
+
+.para {
+    margin-right: 24px;
+}
+
+.logout {
+    display: flex;
+    margin-right: 24px;
+}
+
+.logout img {
+    height: 20px;
+    width: 20px;
+    margin-top: 18px;
+}
+
+.main-pg {
+    background-color: white;
+    width: 100vw;
+    max-height: 100vh;
+    display: flex;
+    justify-content: flex-start;
+    position: absolute;
+    top: 70px;
+}
+
+.categories-title {
+    padding-left: 32px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #31a653;
+    margin-bottom: 18px;
+}
+
+.categories-list {
+    list-style: none;
+    padding: 0 0 0 24px;
+    margin: 0;
+    color: black;
+}
+
+.sidebar {
+    width: 220px;
+    background: #f4f7f3;
+    border-right: 1px solid #e0e0e0;
+    padding: 28px 0;
+    box-sizing: border-box;
+    height: 690px;
+    overflow-y: scroll;
+}
+
+.categories-list li {
+    margin-bottom: 10px;
+}
+
+.cart {
+    display: flex;
+    color: black;
+}
+
+.arrowr {
+    height: 25px;
+    width: 25px;
+    margin-top: 19px;
+    margin-left: 5px;
+}
+
+.veg-head {
+    font-size: 25px;
+}
+
+.sub-cart {
+    display: flex;
+    color: black;
+}
+
+.full-cart {
+    border: 1px solid #D8D8D8;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 7px;
+    width: 250px;
+    margin-left: 50px;
+}
+
+.full-cart img {
+    height: 120px;
+    width: 120px;
+}
+
+.full-cart button {
+    margin-top: 30px;
+    background-color: white;
+    color: #31a653;
+    border: 1px solid #31a653;
+}
+
+.price {
+    color: #808080;
+}
+
+.tot-price {
+    margin-right: 40px;
+}
+
+.product {
+    font-weight: bold;
+}
+
+.tot-cart {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-section p {
+    margin: 8px 0;
+    font-size: 14px;
+    font-weight: bold;
+    /* thicker text */
+    text-align: center;
+    color: white;
+}
+
+.social-icons {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.social-icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin: 0 8px;
+    border: 2px solid white;
+    border-radius: 8px;
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    background-color: white;
+    color: #004400;
+    transform: scale(1.1);
+}
+
+.copyright p {
+    margin: 8px 0;
+    font-size: 12px;
+    text-align: center;
+    color: white;
+}
+
+.footer {
+    background-color: #004400;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 180px;
+}
+
+.items {
+    height: calc(100vh - 180px - 70px);
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    display: flex;
+    flex-direction: column;
+}
+
+.products-row {
+    display: flex;
+    overflow-x: scroll;
+}
+
+.product-card {
+    height: 150px;
+    padding: 40px;
+    border-radius: 5px;
+    border: 1px solid #D8D8D8;
+    margin-left: 20px;
+}
+
+.product-card img {
+    width: 68px;
+    height: 68px;
+    border-radius: 5px;
+    object-fit: contain;
+    margin-bottom: 14px;
+}
+
+.product-title {
+    font-weight: 600;
+    font-size: 16px;
+    color: #242e29;
+    margin-bottom: 4px;
+    text-align: center;
+}
+
+.product-details {
+    color: #72757e;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.product-price {
+    font-size: 15px;
+    font-weight: bold;
+    color: #31a653;
+    margin-bottom: 12px;
+}
+
+.product-card button {
+    color: #31a653;
+    background-color: #fff;
+    border: 1px solid #31a653;
+    border-radius: 6px;
+    padding: 10px;
+    width: 60px;
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 500;
+
+
+}
+
+.paras {
+    color: #808080;
+}
+
+.item {
+    display: flex;
+    gap: 10px;
+}
+
+.text {
+    overflow: hidden;
+    height: 25px;
+    width: 80px;
+
+}
+
+.main-heading {
+    display: flex;
+}
+
+.main-heading img {
+    height: 25px;
+    width: 25px;
+    margin-top: 25px;
+}
+.active-category {
+    background-color: #e0e0e0;
+    font-weight: bold;
+    color: #000;
+    border-left: 5px solid #2cb135;
+    padding-left: 27px; /* Adjust padding to make room for the border */
+}
+
+/* Make sure to adjust the categories-list li to have consistent padding */
+.categories-list li {
+    margin-bottom: 10px;
+}
+
+/* Ensure the hover effect is also present */
+.categories-list li:hover {
+    background-color: #e0e0e0;
+}
+
+.categories-list li a {
+    color: inherit; /* Inherit the color from the parent li */
+    text-decoration: none;
+}
